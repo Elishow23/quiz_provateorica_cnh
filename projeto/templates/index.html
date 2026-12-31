@@ -1,0 +1,16 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quiz cnh</title>
+    <link rel="stylesheet" href="{% static '/style.css' %}">
+</head>
+<body>
+    <h1>QUIZ CNH</h1>
+    <h2>Bem-vindo ao quiz de direção!</h2>
+    <a href="{% url 'questao' %}"><h3>Acessar quiz</h3></a>
+</body>
+</html>
